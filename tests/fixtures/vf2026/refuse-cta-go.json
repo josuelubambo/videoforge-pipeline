@@ -1,0 +1,14 @@
+{
+  "id": "refuse-cta-go",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["forbidden_destination"],
+  "rule": "Identite et destination — guide_url vers /go/. Le CTA du storyboard va au guide, jamais au redirect marchand.",
+  "mutate": [
+    {"op": "set", "path": "document.product.guide_url", "value": "https://media-demo.org/go/B00DEMO001"},
+    {"op": "set", "path": "document.scenes.1.claims.0.source_url", "value": "https://media-demo.org/go/B00DEMO001"},
+    {"op": "set", "path": "document.scenes.2.claims.0.source_url", "value": "https://media-demo.org/go/B00DEMO001"},
+    {"op": "set", "path": "document.scenes.3.claims.0.source_url", "value": "https://media-demo.org/go/B00DEMO001"},
+    {"op": "set", "path": "document.scenes.4.claims.0.source_url", "value": "https://media-demo.org/go/B00DEMO001"}
+  ]
+}

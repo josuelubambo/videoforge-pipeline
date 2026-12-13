@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "video_id": "vf2026-pilote-1-montage",
+  "product": {
+    "asin": "B00DEMO001",
+    "product_id": null,
+    "guide_url": "https://media-demo.org/acme-precision-timer-pro/",
+    "utm": {
+      "utm_source": "shorts",
+      "utm_medium": "video",
+      "utm_campaign": "vf2026_pilot",
+      "utm_content": "pilote-1"
+    }
+  },
+  "voice": {
+    "voice_id": "af_bella",
+    "engine": "kokoro",
+    "model": "kokoro-v1.0.onnx",
+    "version": "0.6.1",
+    "params": {"speed": 1.0},
+    "selection_reason": "Owner preference C01, Kokoro af_bella at speed 1.0. One voice covers every segment, disclosure included. listening_validation stays pending_human. Technical prototype, not publishable.",
+    "listening_validation": {
+      "status": "pending_human",
+      "by": null,
+      "date": null,
+      "render_sha256": null,
+      "evidence_ref": null
+    },
+    "selection": {
+      "source": "owner_preference",
+      "sample": "C01",
+      "sample_sha256": "79f5c749dcb541c4d00d2e21df705cef05e4dc78affdee387b94b159453ccb8b"
+    }
+  },
+  "disclosure": {
+    "text": "Disclosure: This demo contains partner links.",
+    "narration": {"segment_id": "n-disclosure"},
+    "overlay_start": 0,
+    "spoken_start_max": 3,
+    "repeat_on_cta": true
+  },
+  "scenes": [
+    {
+      "scene_id": "hook-01",
+      "role": "hook",
+      "approved_text": "Is it cooked through?",
+      "claims": [],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 2.0633, "target": 2.0667, "max": 2.0700},
+      "narration": {"segment_id": "n-hook"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40},
+      "shots": [
+        {
+          "shot_id": "hook-01-a",
+          "media_sha256": "49f8e35f7bfaf15db9b67a755d46c67b00b85673e649418bde7032a5974fac81",
+          "kind": "clip",
+          "depicts": "ambiance",
+          "asin": null,
+          "source_in": 1.0,
+          "source_out": 4.0,
+          "weight": 1,
+          "motion": "none",
+          "focus": {"x": 0.5, "y": 0.46, "w": 0.62, "h": 0.78},
+          "transition": {"type": "cut", "duration": 0},
+          "audio_segment": "n-hook",
+          "cue": "Is",
+          "badge": "Ambiance"
+        }
+      ]
+    },
+    {
+      "scene_id": "product-01",
+      "role": "product",
+      "approved_text": "Acme Precision Timer Pro Digital.",
+      "claims": [
+        {
+          "text": "Acme Precision Timer Pro Digital",
+          "source_url": "https://media-demo.org/acme-precision-timer-pro/",
+          "source_quote": "Acme Precision Timer Pro Digital"
+        }
+      ],
+      "media": null,
+      "duration": {"min": 6.4300, "target": 6.4333, "max": 6.4367},
+      "narration": {"segment_id": "n-product"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40},
+      "shots": [
+        {
+          "shot_id": "product-01-a",
+          "media_sha256": "5b7772f2297ac6d866b1769babbe1cde9523e64cad03e9f281078004c6e8cbf2",
+          "kind": "photo",
+          "depicts": "ambiance",
+          "asin": null,
+          "source_in": null,
+          "source_out": null,
+          "weight": 0.55,
+          "motion": "push_in",
+          "focus": {"x": 0.5, "y": 0.58, "w": 0.3, "h": 0.62},
+          "transition": {"type": "fade", "duration": 0.2},
+          "audio_segment": "n-product",
+          "cue": "Alpha",
+          "badge": "Ambiance",
+          "marker": "Média produit requis"
+        },
+        {
+          "shot_id": "product-01-b",
+          "media_sha256": "7421d0107d142e8eeba0c11f6538e450369dafe2d60ac78c329584acf9300ce6",
+          "kind": "photo",
+          "depicts": "ambiance",
+          "asin": null,
+          "source_in": null,
+          "source_out": null,
+          "weight": 0.45,
+          "motion": "pan_right",
+          "focus": {"x": 0.42, "y": 0.52, "w": 0.3, "h": 0.55},
+          "transition": {"type": "cut", "duration": 0},
+          "audio_segment": "n-product",
+          "cue": "Instant",
+          "badge": "Ambiance",
+          "marker": "Média produit requis"
+        }
+      ]
+    },
+    {
+      "scene_id": "feature-probe",
+      "role": "feature",
+      "approved_text": "Stainless steel probe. Temperature within two seconds.",
+      "claims": [
+        {
+          "text": "Stainless steel probe, clear LCD, within one to two seconds",
+          "source_url": "https://media-demo.org/acme-precision-timer-pro/",
+          "source_quote": "It features a anodized aluminum sensor that you insert into the thickest part of your studio, workshop, or lab tasks, and within one to two seconds, it displays the elapsed reading on a clear LCD screen."
+        }
+      ],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 3.5300, "target": 3.5333, "max": 3.5367},
+      "narration": {"segment_id": "n-feature-probe"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40},
+      "shots": [
+        {
+          "shot_id": "feature-probe-a",
+          "media_sha256": "cf330aedc97f009e287f1acf9a1c01751fc6449c8cf6e9d58832b8d2bdfdf198",
+          "kind": "clip",
+          "depicts": "ambiance",
+          "asin": null,
+          "source_in": 4.0,
+          "source_out": 9.0,
+          "weight": 1,
+          "motion": "none",
+          "focus": {"x": 0.66, "y": 0.74, "w": 0.22, "h": 0.38},
+          "transition": {"type": "cut", "duration": 0},
+          "audio_segment": "n-feature-probe",
+          "cue": "Stainless",
+          "badge": "Ambiance"
+        }
+      ]
+    },
+    {
+      "scene_id": "feature-display",
+      "role": "feature",
+      "approved_text": "Auto-rotating display, backlight button.",
+      "claims": [
+        {
+          "text": "Auto-rotating display and backlight button",
+          "source_url": "https://media-demo.org/acme-precision-timer-pro/",
+          "source_quote": "The display rotates automatically, so you can read it from any angle, and it has a backlight that activates with a button press for low-light conditions."
+        }
+      ],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 2.6300, "target": 2.6333, "max": 2.6367},
+      "narration": {"segment_id": "n-feature-display"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40},
+      "shots": [
+        {
+          "shot_id": "feature-display-a",
+          "media_sha256": "43f40e5ba2343c342ad29caf58dc9c760419ee8cd88e2c783025e376fb79f862",
+          "kind": "photo",
+          "depicts": "ambiance",
+          "asin": null,
+          "source_in": null,
+          "source_out": null,
+          "weight": 1,
+          "motion": "pan_up",
+          "focus": {"x": 0.5, "y": 0.5, "w": 0.34, "h": 0.62},
+          "transition": {"type": "cut", "duration": 0},
+          "audio_segment": "n-feature-display",
+          "cue": "Auto-rotating",
+          "badge": "Ambiance"
+        }
+      ]
+    },
+    {
+      "scene_id": "feature-ip67",
+      "role": "feature",
+      "approved_text": "IP67 waterproof. Briefly submerge to clean.",
+      "claims": [
+        {
+          "text": "IP67 waterproof rating, submerge for cleaning",
+          "source_url": "https://media-demo.org/acme-precision-timer-pro/",
+          "source_quote": "The IP67 waterproof rating is a key feature here, as it allows the entire unit to be submerged in water for cleaning or even dropped in a sink without issue."
+        }
+      ],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 3.9633, "target": 3.9667, "max": 3.9700},
+      "narration": {"segment_id": "n-feature-ip67"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40},
+      "shots": [
+        {
+          "shot_id": "feature-ip67-a",
+          "media_sha256": "1357a76a6ea12519f52bf3f4751b7cb7376f9f7edbe339c9a01e07de71486873",
+          "kind": "clip",
+          "depicts": "ambiance",
+          "asin": null,
+          "source_in": 1.0,
+          "source_out": 6.5,
+          "weight": 1,
+          "motion": "none",
+          "focus": {"x": 0.48, "y": 0.5, "w": 0.26, "h": 0.7},
+          "transition": {"type": "cut", "duration": 0},
+          "audio_segment": "n-feature-ip67",
+          "cue": "IP67",
+          "badge": "Ambiance"
+        }
+      ]
+    },
+    {
+      "scene_id": "tradeoff-01",
+      "role": "tradeoff",
+      "approved_text": "Spot checks only, not a permanent wall mount.",
+      "claims": [
+        {
+          "text": "Instant-read spot check, not a permanent wall mount",
+          "source_url": "https://media-demo.org/acme-precision-timer-pro/",
+          "source_quote": "No, this is an instant-response timer, not a permanent wall mount."
+        }
+      ],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 2.5300, "target": 2.5333, "max": 2.5367},
+      "narration": {"segment_id": "n-tradeoff"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40},
+      "shots": [
+        {
+          "shot_id": "tradeoff-01-a",
+          "media_sha256": "85bc93e20b23201927c325430308d84500b1799cf9838e9686cdd3ad271b360e",
+          "kind": "clip",
+          "depicts": "ambiance",
+          "asin": null,
+          "source_in": 0.8,
+          "source_out": 3.5,
+          "weight": 0.55,
+          "motion": "none",
+          "focus": {"x": 0.38, "y": 0.5, "w": 0.24, "h": 0.55},
+          "transition": {"type": "cut", "duration": 0},
+          "audio_segment": "n-tradeoff",
+          "cue": "Spot",
+          "badge": "Ambiance"
+        },
+        {
+          "shot_id": "tradeoff-01-b",
+          "media_sha256": "edf786850d6fa2a55332cfe2defbc526543ceddce90f55fdbb816ae8c6ca47e9",
+          "kind": "photo",
+          "depicts": "ambiance",
+          "asin": null,
+          "source_in": null,
+          "source_out": null,
+          "weight": 0.45,
+          "motion": "pull_out",
+          "focus": {"x": 0.5, "y": 0.52, "w": 0.4, "h": 0.68},
+          "transition": {"type": "cut", "duration": 0},
+          "audio_segment": "n-tradeoff",
+          "cue": "not",
+          "badge": "Ambiance"
+        }
+      ]
+    },
+    {
+      "scene_id": "cta-01",
+      "role": "cta",
+      "approved_text": "Read the guide. Link in bio.",
+      "claims": [],
+      "media": null,
+      "duration": {"min": 2.8300, "target": 2.8333, "max": 2.8367},
+      "narration": {"segment_id": "n-cta"},
+      "subtitles": {"style": "none", "max_lines": 0, "max_chars": 0},
+      "shots": [
+        {
+          "shot_id": "cta-01-a",
+          "media_sha256": "25265fd76bd50447a71332edc1aee78da7652a1dd7791826c0ee89f11686335c",
+          "kind": "photo",
+          "depicts": "ambiance",
+          "asin": null,
+          "source_in": null,
+          "source_out": null,
+          "weight": 0.58,
+          "motion": "push_in",
+          "focus": {"x": 0.46, "y": 0.48, "w": 0.34, "h": 0.62},
+          "transition": {"type": "fade", "duration": 0.2},
+          "audio_segment": "n-cta",
+          "cue": "Read",
+          "badge": "Ambiance",
+          "marker": "Média produit requis"
+        },
+        {
+          "shot_id": "cta-01-b",
+          "media_sha256": "25265fd76bd50447a71332edc1aee78da7652a1dd7791826c0ee89f11686335c",
+          "kind": "photo",
+          "depicts": "ambiance",
+          "asin": null,
+          "source_in": null,
+          "source_out": null,
+          "weight": 0.42,
+          "motion": "push_in",
+          "focus": {"x": 0.48, "y": 0.46, "w": 0.3, "h": 0.55},
+          "transition": {"type": "cut", "duration": 0},
+          "audio_segment": "n-cta",
+          "cue": null,
+          "badge": "Ambiance",
+          "marker": "Média produit requis"
+        }
+      ]
+    }
+  ]
+}

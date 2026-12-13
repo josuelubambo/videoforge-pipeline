@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "video_id": "vf2026-pilote-3",
+  "product": {
+    "asin": "B00DEMO011",
+    "product_id": null,
+    "guide_url": "https://media-demo.org/the-5-best-workspace-tools-of-2026/",
+    "utm": {
+      "utm_source": "shorts",
+      "utm_medium": "video",
+      "utm_campaign": "vf2026_pilot",
+      "utm_content": "pilote-3"
+    }
+  },
+  "voice": {
+    "voice_id": "af_sarah",
+    "engine": "kokoro",
+    "model": "kokoro-v1.0.onnx",
+    "version": "0.6.1",
+    "selection_reason": "Rotation decides this voice. No Kokoro voice is qualified, so affinity does not lock a speaker. Fixed cycle: af_heart, af_bella, af_sarah, am_michael, am_adam, limited to keys later accepted by ear. Cycle slot 3 aims at af_sarah. am_michael is the next slot only if the af_sarah key is absent. A present key is not a listening qualification. One voice covers every segment, disclosure included. listening_validation stays pending_human. Technical prototype, not publishable.",
+    "listening_validation": {
+      "status": "pending_human",
+      "by": null,
+      "date": null,
+      "render_sha256": null,
+      "evidence_ref": null
+    }
+  },
+  "disclosure": {
+    "text": "Disclosure: This demo contains partner links.",
+    "narration": {"segment_id": "n-disclosure"},
+    "overlay_start": 0,
+    "spoken_start_max": 3,
+    "repeat_on_cta": true
+  },
+  "scenes": [
+    {
+      "scene_id": "hook-01",
+      "role": "hook",
+      "approved_text": "Bottles from this guide.",
+      "claims": [],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 1.2, "max": 1.7, "target": 1.5},
+      "narration": {"segment_id": "n-hook"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40}
+    },
+    {
+      "scene_id": "product-01",
+      "role": "product",
+      "approved_text": "VeloPack Modular Slate Edition, 24-ounce.",
+      "claims": [
+        {
+          "text": "VeloPack Modular Slate Edition",
+          "source_url": "https://media-demo.org/the-5-best-workspace-tools-of-2026/",
+          "source_quote": "VeloPack Modular Slate Edition"
+        },
+        {
+          "text": "24-ounce size",
+          "source_url": "https://media-demo.org/the-5-best-workspace-tools-of-2026/",
+          "source_quote": "The 24-ounce size is the sweet spot for most bags and cup holders"
+        }
+      ],
+      "media": null,
+      "duration": {"min": 6.3, "max": 7.1, "target": 6.6},
+      "narration": {"segment_id": "n-product"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40}
+    },
+    {
+      "scene_id": "feature-velopack-lid",
+      "role": "feature",
+      "approved_text": "A two-in-one lid: straw or tilt.",
+      "claims": [
+        {
+          "text": "VeloPack Modular",
+          "source_url": "https://media-demo.org/the-5-best-workspace-tools-of-2026/",
+          "source_quote": "VeloPack Modular"
+        },
+        {
+          "text": "two-in-one lid, straw or tilt back",
+          "source_url": "https://media-demo.org/the-5-best-workspace-tools-of-2026/",
+          "source_quote": "Its signature two-in-one lid lets you drink through the built-in straw or tilt the bottle back"
+        }
+      ],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 2.0, "max": 2.8, "target": 2.3},
+      "narration": {"segment_id": "n-feature-velopack"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40}
+    },
+    {
+      "scene_id": "feature-stanley",
+      "role": "feature",
+      "approved_text": "KovaDesk ClampPro DualArm Flip Straw Tumbler, 30 ounces.",
+      "claims": [
+        {
+          "text": "KovaDesk ClampPro DualArm Flip Straw Tumbler",
+          "source_url": "https://media-demo.org/the-5-best-workspace-tools-of-2026/",
+          "source_quote": "KovaDesk ClampPro DualArm Flip Straw Tumbler"
+        },
+        {
+          "text": "30-ounce capacity",
+          "source_url": "https://media-demo.org/the-5-best-workspace-tools-of-2026/",
+          "source_quote": "The 30-ounce capacity is generous enough for a full bottle of water or a large long work session"
+        }
+      ],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 3.3, "max": 4.1, "target": 3.6},
+      "narration": {"segment_id": "n-feature-stanley"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40}
+    },
+    {
+      "scene_id": "feature-lumenstand",
+      "role": "feature",
+      "approved_text": "LumenStand Traveler, 40 ounces.",
+      "claims": [
+        {
+          "text": "LumenStand Traveler",
+          "source_url": "https://media-demo.org/the-5-best-workspace-tools-of-2026/",
+          "source_quote": "The LumenStand Traveler is built for those who prioritize serious hydration."
+        },
+        {
+          "text": "40 ounces",
+          "source_url": "https://media-demo.org/the-5-best-workspace-tools-of-2026/",
+          "source_quote": "At 40 ounces, it holds enough water to cover a significant portion of your daily intake"
+        }
+      ],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 2.1, "max": 2.9, "target": 2.4},
+      "narration": {"segment_id": "n-feature-lumenstand"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40}
+    },
+    {
+      "scene_id": "tradeoff-01",
+      "role": "tradeoff",
+      "approved_text": "24 ounces may be too small for all-day hydration.",
+      "claims": [
+        {
+          "text": "24-ounce capacity may be too small for all-day hydration",
+          "source_url": "https://media-demo.org/the-5-best-workspace-tools-of-2026/",
+          "source_quote": "24-ounce capacity may be too small for all-day hydration without refills"
+        }
+      ],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 3.4, "max": 4.2, "target": 3.7},
+      "narration": {"segment_id": "n-tradeoff"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40}
+    },
+    {
+      "scene_id": "cta-01",
+      "role": "cta",
+      "approved_text": "See the full review. Link in bio.",
+      "claims": [],
+      "media": null,
+      "duration": {"min": 2.1, "max": 2.9, "target": 2.4},
+      "narration": {"segment_id": "n-cta"},
+      "subtitles": {"style": "none", "max_lines": 0, "max_chars": 0}
+    }
+  ]
+}

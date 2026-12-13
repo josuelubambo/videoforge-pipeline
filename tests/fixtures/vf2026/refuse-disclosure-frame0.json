@@ -1,0 +1,10 @@
+{
+  "id": "refuse-disclosure-frame0",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["disclosure_not_on_first_frame"],
+  "rule": "Divulgation — le plan dit overlay_start 0, mais l'observation decodee frame0_disclosure est fausse.",
+  "mutate": [
+    {"op": "set", "path": "context.frame0_disclosure", "value": false}
+  ]
+}

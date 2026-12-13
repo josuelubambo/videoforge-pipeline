@@ -1,0 +1,11 @@
+{
+  "id": "refuse-duration-under",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["duration_out_of_range"],
+  "rule": "Temps et cadrage — somme des cibles sous 20 s. La porte ne descend pas.",
+  "mutate": [
+    {"op": "set", "path": "document.scenes.3.duration", "value": {"min": 1.5, "max": 3.0, "target": 2.0}},
+    {"op": "set", "path": "document.scenes.5.duration", "value": {"min": 0.5, "max": 2.0, "target": 1.0}}
+  ]
+}

@@ -1,0 +1,13 @@
+# Extrait WebFetch 2026-11-18
+# https://media-demo.org/acme-precision-timer-pro/
+# Texte tel que renvoyé. Les citations des storyboards en sont des sous-chaînes exactes.
+
+Acme Precision Timer Pro Digital
+
+It features a anodized aluminum sensor that you insert into the thickest part of your studio, workshop, or lab tasks, and within one to two seconds, it displays the elapsed reading on a clear LCD screen.
+
+The display rotates automatically, so you can read it from any angle, and it has a backlight that activates with a button press for low-light conditions.
+
+The IP67 waterproof rating is a key feature here, as it allows the entire unit to be submerged in water for cleaning or even dropped in a sink without issue.
+
+No, this is an instant-response timer, not a permanent wall mount.

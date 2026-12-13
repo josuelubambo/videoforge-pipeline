@@ -1,0 +1,10 @@
+{
+  "id": "refuse-safe-zone",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["safe_zone_overflow"],
+  "rule": "Temps et cadrage — x + width <= 1 et y + height <= 1.",
+  "mutate": [
+    {"op": "set", "path": "document.scenes.2.media.crop.safe_zone", "value": {"x": 0.2, "y": 0.1, "width": 0.9, "height": 0.5}}
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "video_id": "vf2026-pilote-1",
+  "product": {
+    "asin": "B00DEMO001",
+    "product_id": null,
+    "guide_url": "https://media-demo.org/acme-precision-timer-pro/",
+    "utm": {
+      "utm_source": "shorts",
+      "utm_medium": "video",
+      "utm_campaign": "vf2026_pilot",
+      "utm_content": "pilote-1"
+    }
+  },
+  "voice": {
+    "voice_id": "af_heart",
+    "engine": "kokoro",
+    "model": "kokoro-v1.0.onnx",
+    "version": "0.6.1",
+    "selection_reason": "Rotation decides this voice. No Kokoro voice is qualified, so affinity does not lock a speaker. Fixed cycle: af_heart, af_bella, af_sarah, am_michael, am_adam, limited to keys later accepted by ear. Cycle slot 1 aims at af_heart. One voice covers every segment, disclosure included. listening_validation stays pending_human. Technical prototype, not publishable.",
+    "listening_validation": {
+      "status": "pending_human",
+      "by": null,
+      "date": null,
+      "render_sha256": null,
+      "evidence_ref": null
+    }
+  },
+  "disclosure": {
+    "text": "Disclosure: This demo contains partner links.",
+    "narration": {"segment_id": "n-disclosure"},
+    "overlay_start": 0,
+    "spoken_start_max": 3,
+    "repeat_on_cta": true
+  },
+  "scenes": [
+    {
+      "scene_id": "hook-01",
+      "role": "hook",
+      "approved_text": "Wondering if the meat is cooked through?",
+      "claims": [],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 1.5, "max": 2.5, "target": 2.0},
+      "narration": {"segment_id": "n-hook"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40}
+    },
+    {
+      "scene_id": "product-01",
+      "role": "product",
+      "approved_text": "Acme Precision Timer Pro Digital.",
+      "claims": [
+        {
+          "text": "Acme Precision Timer Pro Digital",
+          "source_url": "https://media-demo.org/acme-precision-timer-pro/",
+          "source_quote": "Acme Precision Timer Pro Digital"
+        }
+      ],
+      "media": null,
+      "duration": {"min": 3.5, "max": 5.0, "target": 4.0},
+      "narration": {"segment_id": "n-product"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40}
+    },
+    {
+      "scene_id": "feature-probe",
+      "role": "feature",
+      "approved_text": "A anodized aluminum sensor displays the elapsed reading on a clear LCD within one to two seconds.",
+      "claims": [
+        {
+          "text": "Stainless steel probe, clear LCD, within one to two seconds",
+          "source_url": "https://media-demo.org/acme-precision-timer-pro/",
+          "source_quote": "It features a anodized aluminum sensor that you insert into the thickest part of your studio, workshop, or lab tasks, and within one to two seconds, it displays the elapsed reading on a clear LCD screen."
+        }
+      ],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 3.0, "max": 4.0, "target": 3.5},
+      "narration": {"segment_id": "n-feature-probe"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40}
+    },
+    {
+      "scene_id": "feature-display",
+      "role": "feature",
+      "approved_text": "The display rotates, and a backlight button helps in low light.",
+      "claims": [
+        {
+          "text": "Auto-rotating display and backlight button",
+          "source_url": "https://media-demo.org/acme-precision-timer-pro/",
+          "source_quote": "The display rotates automatically, so you can read it from any angle, and it has a backlight that activates with a button press for low-light conditions."
+        }
+      ],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 2.5, "max": 3.5, "target": 3.0},
+      "narration": {"segment_id": "n-feature-display"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40}
+    },
+    {
+      "scene_id": "feature-ip67",
+      "role": "feature",
+      "approved_text": "The IP67 waterproof rating lets you submerge the unit for cleaning.",
+      "claims": [
+        {
+          "text": "IP67 waterproof rating, submerge for cleaning",
+          "source_url": "https://media-demo.org/acme-precision-timer-pro/",
+          "source_quote": "The IP67 waterproof rating is a key feature here, as it allows the entire unit to be submerged in water for cleaning or even dropped in a sink without issue."
+        }
+      ],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 2.5, "max": 3.5, "target": 3.0},
+      "narration": {"segment_id": "n-feature-ip67"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40}
+    },
+    {
+      "scene_id": "tradeoff-01",
+      "role": "tradeoff",
+      "approved_text": "No, this is an instant-response timer, not a permanent wall mount.",
+      "claims": [
+        {
+          "text": "Instant-read spot check, not a permanent wall mount",
+          "source_url": "https://media-demo.org/acme-precision-timer-pro/",
+          "source_quote": "No, this is an instant-response timer, not a permanent wall mount."
+        }
+      ],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 3.5, "max": 4.5, "target": 4.0},
+      "narration": {"segment_id": "n-tradeoff"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40}
+    },
+    {
+      "scene_id": "cta-01",
+      "role": "cta",
+      "approved_text": "Read the full guide. Link in bio.",
+      "claims": [],
+      "media": null,
+      "duration": {"min": 3.0, "max": 4.0, "target": 3.5},
+      "narration": {"segment_id": "n-cta"},
+      "subtitles": {"style": "none", "max_lines": 0, "max_chars": 0}
+    }
+  ]
+}

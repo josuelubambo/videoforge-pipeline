@@ -1,0 +1,10 @@
+{
+  "id": "refuse-ambience-as-product",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["ambience_as_product"],
+  "rule": "Refus d'incorporation — illustration generated_local presentee comme le produit, meme avec empreinte admise et scope_video true.",
+  "mutate": [
+    {"op": "set", "path": "document.scenes.2.media.depiction", "value": "product"}
+  ]
+}

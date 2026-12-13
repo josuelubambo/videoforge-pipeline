@@ -1,0 +1,43 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+config.toml
+*.pem
+*.key
+*.secret
+
+# Generated media, renders & runtime state
+data/
+drafts/
+essais/
+variantes/
+out/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.sqlite
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# OS & editor
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Excluded local working directories
+docs/
+pilotes/
+voix/

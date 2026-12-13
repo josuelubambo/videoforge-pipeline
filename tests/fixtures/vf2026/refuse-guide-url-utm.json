@@ -1,0 +1,14 @@
+{
+  "id": "refuse-guide-url-utm",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["guide_url_not_canonical"],
+  "rule": "Identite et destination — guide_url canonique, sans utm embarque. Les UTM sont construites une seule fois depuis l'objet utm.",
+  "mutate": [
+    {"op": "set", "path": "document.product.guide_url", "value": "https://media-demo.org/acme-precision-timer-pro/?utm_source=shorts"},
+    {"op": "set", "path": "document.scenes.1.claims.0.source_url", "value": "https://media-demo.org/acme-precision-timer-pro/?utm_source=shorts"},
+    {"op": "set", "path": "document.scenes.2.claims.0.source_url", "value": "https://media-demo.org/acme-precision-timer-pro/?utm_source=shorts"},
+    {"op": "set", "path": "document.scenes.3.claims.0.source_url", "value": "https://media-demo.org/acme-precision-timer-pro/?utm_source=shorts"},
+    {"op": "set", "path": "document.scenes.4.claims.0.source_url", "value": "https://media-demo.org/acme-precision-timer-pro/?utm_source=shorts"}
+  ]
+}

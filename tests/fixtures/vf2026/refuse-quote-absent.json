@@ -1,0 +1,10 @@
+{
+  "id": "refuse-quote-absent",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["quote_not_verbatim"],
+  "rule": "Editorial — source_quote absente du guide, chiffres compris. 0.5 degre Fahrenheit n'est pas sur la page Acme Precision lue.",
+  "mutate": [
+    {"op": "set", "path": "document.scenes.2.claims.0.source_quote", "value": "within 0.5 degrees Fahrenheit"}
+  ]
+}

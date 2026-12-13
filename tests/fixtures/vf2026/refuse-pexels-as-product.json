@@ -1,0 +1,11 @@
+{
+  "id": "refuse-pexels-as-product",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["ambience_as_product"],
+  "rule": "Refus d'incorporation — plan Pexels presente comme le produit, quel que soit le role et meme avec scope_video true.",
+  "mutate": [
+    {"op": "set", "path": "document.scenes.2.media.provenance.source_type", "value": "pexels"},
+    {"op": "set", "path": "document.scenes.2.media.depiction", "value": "product"}
+  ]
+}

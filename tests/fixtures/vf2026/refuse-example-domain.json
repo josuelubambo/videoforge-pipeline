@@ -1,0 +1,14 @@
+{
+  "id": "refuse-example-domain",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["example_domain"],
+  "rule": "Identite et destination — domaine d'exemple refuse, comme le brouillon .example du contrat.",
+  "mutate": [
+    {"op": "set", "path": "document.product.guide_url", "value": "https://demo-site.example/acme-precision-timer-pro/"},
+    {"op": "set", "path": "document.scenes.1.claims.0.source_url", "value": "https://demo-site.example/acme-precision-timer-pro/"},
+    {"op": "set", "path": "document.scenes.2.claims.0.source_url", "value": "https://demo-site.example/acme-precision-timer-pro/"},
+    {"op": "set", "path": "document.scenes.3.claims.0.source_url", "value": "https://demo-site.example/acme-precision-timer-pro/"},
+    {"op": "set", "path": "document.scenes.4.claims.0.source_url", "value": "https://demo-site.example/acme-precision-timer-pro/"}
+  ]
+}

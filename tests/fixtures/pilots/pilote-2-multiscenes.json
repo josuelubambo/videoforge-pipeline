@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "video_id": "vf2026-pilote-2",
+  "product": {
+    "asin": "B00DEMO002",
+    "product_id": null,
+    "guide_url": "https://media-demo.org/nexa-compact-desk-lamp-pro/",
+    "utm": {
+      "utm_source": "shorts",
+      "utm_medium": "video",
+      "utm_campaign": "vf2026_pilot",
+      "utm_content": "pilote-2"
+    }
+  },
+  "voice": {
+    "voice_id": "af_bella",
+    "engine": "kokoro",
+    "model": "kokoro-v1.0.onnx",
+    "version": "0.6.1",
+    "selection_reason": "Rotation decides this voice. No Kokoro voice is qualified, so affinity does not lock a speaker. Fixed cycle: af_heart, af_bella, af_sarah, am_michael, am_adam, limited to keys later accepted by ear. Cycle slot 2 aims at af_bella, the voice after af_heart. One voice covers every segment, disclosure included. listening_validation stays pending_human. Technical prototype, not publishable.",
+    "listening_validation": {
+      "status": "pending_human",
+      "by": null,
+      "date": null,
+      "render_sha256": null,
+      "evidence_ref": null
+    }
+  },
+  "disclosure": {
+    "text": "Disclosure: This demo contains partner links.",
+    "narration": {"segment_id": "n-disclosure"},
+    "overlay_start": 0,
+    "spoken_start_max": 3,
+    "repeat_on_cta": true
+  },
+  "scenes": [
+    {
+      "scene_id": "hook-01",
+      "role": "hook",
+      "approved_text": "Busy morning? A single cup.",
+      "claims": [],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 1.6, "max": 2.1, "target": 1.9},
+      "narration": {"segment_id": "n-hook"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40}
+    },
+    {
+      "scene_id": "product-01",
+      "role": "product",
+      "approved_text": "Nexa Compact Desk Lamp Pro, Matte.",
+      "claims": [
+        {
+          "text": "Nexa Compact Desk Lamp Pro, Matte",
+          "source_url": "https://media-demo.org/nexa-compact-desk-lamp-pro/",
+          "source_quote": "Nexa Compact Desk Lamp Pro, Matte"
+        }
+      ],
+      "media": null,
+      "duration": {"min": 7.6, "max": 8.4, "target": 7.9},
+      "narration": {"segment_id": "n-product"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40}
+    },
+    {
+      "scene_id": "feature-reservoir",
+      "role": "feature",
+      "approved_text": "A 42-ounce removable water reservoir.",
+      "claims": [
+        {
+          "text": "42-ounce removable water reservoir",
+          "source_url": "https://media-demo.org/nexa-compact-desk-lamp-pro/",
+          "source_quote": "It includes a 42-ounce removable water reservoir"
+        }
+      ],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 2.5, "max": 3.3, "target": 2.8},
+      "narration": {"segment_id": "n-feature-reservoir"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40}
+    },
+    {
+      "scene_id": "feature-sizes",
+      "role": "feature",
+      "approved_text": "Three cup sizes: 8, 10, and 12 ounces.",
+      "claims": [
+        {
+          "text": "Three cup sizes: 8, 10, and 12 ounces",
+          "source_url": "https://media-demo.org/nexa-compact-desk-lamp-pro/",
+          "source_quote": "three different cup sizes (8, 10, and 12 ounces)"
+        }
+      ],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 2.8, "max": 3.6, "target": 3.1},
+      "narration": {"segment_id": "n-feature-sizes"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40}
+    },
+    {
+      "scene_id": "feature-heat",
+      "role": "feature",
+      "approved_text": "An advertised 60-second heating time.",
+      "claims": [
+        {
+          "text": "Advertised 60-second heating time",
+          "source_url": "https://media-demo.org/nexa-compact-desk-lamp-pro/",
+          "source_quote": "an advertised 60-second heating time"
+        }
+      ],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 2.2, "max": 3.0, "target": 2.5},
+      "narration": {"segment_id": "n-feature-heat"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40}
+    },
+    {
+      "scene_id": "tradeoff-01",
+      "role": "tradeoff",
+      "approved_text": "Not compatible with the official Nexa My Snap-Fit reusable filter.",
+      "claims": [
+        {
+          "text": "Not compatible with the official Nexa My Snap-Fit reusable filter",
+          "source_url": "https://media-demo.org/nexa-compact-desk-lamp-pro/",
+          "source_quote": "The Compact Pro is not compatible with the official Nexa My Snap-Fit reusable filter."
+        }
+      ],
+      "media": {
+        "path": null,
+        "sha256": null,
+        "provenance": {
+          "source_type": "generated_local",
+          "license": null,
+          "authorized_by": null,
+          "scope_video": false,
+          "evidence": "Local ambiance plate for a technical prototype. Not a picture of the product. No product image is authorized. Not for publication."
+        },
+        "kind": "illustration",
+        "depiction": "ambience",
+        "crop": {"mode": "contain", "safe_zone": {"x": 0.06, "y": 0.09, "width": 0.88, "height": 0.62}},
+        "motion": {"type": "none", "params": {}}
+      },
+      "duration": {"min": 4.0, "max": 4.8, "target": 4.3},
+      "narration": {"segment_id": "n-tradeoff"},
+      "subtitles": {"style": "highlighted_ass", "max_lines": 2, "max_chars": 40}
+    },
+    {
+      "scene_id": "cta-01",
+      "role": "cta",
+      "approved_text": "Full guide in bio.",
+      "claims": [],
+      "media": null,
+      "duration": {"min": 1.0, "max": 1.8, "target": 1.3},
+      "narration": {"segment_id": "n-cta"},
+      "subtitles": {"style": "none", "max_lines": 0, "max_chars": 0}
+    }
+  ]
+}

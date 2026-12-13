@@ -1,0 +1,10 @@
+{
+  "id": "refuse-disclosure-absent",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["disclosure_absent"],
+  "rule": "Divulgation — objet disclosure absent.",
+  "mutate": [
+    {"op": "delete", "path": "document.disclosure"}
+  ]
+}

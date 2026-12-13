@@ -1,0 +1,10 @@
+{
+  "id": "refuse-hash-mismatch",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["media_hash_mismatch"],
+  "rule": "Medias admissibles — empreinte du storyboard differente de la preuve admise pour ce chemin.",
+  "mutate": [
+    {"op": "set", "path": "document.scenes.2.media.sha256", "value": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210"}
+  ]
+}

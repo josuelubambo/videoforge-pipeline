@@ -1,0 +1,10 @@
+{
+  "id": "refuse-duration-over",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["duration_out_of_range"],
+  "rule": "Temps et cadrage — somme des cibles au-dessus de 24 s.",
+  "mutate": [
+    {"op": "set", "path": "document.scenes.1.duration", "value": {"min": 4.0, "max": 10.0, "target": 9.0}}
+  ]
+}

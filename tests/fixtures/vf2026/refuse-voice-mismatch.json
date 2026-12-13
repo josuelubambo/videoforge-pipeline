@@ -1,0 +1,10 @@
+{
+  "id": "refuse-voice-mismatch",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["voice_mismatch"],
+  "rule": "Voix et ecoute — une video, une seule voix, divulgation comprise. Deux voice_id dans segment_voices.",
+  "mutate": [
+    {"op": "set", "path": "context.segment_voices", "value": {"n-hook": "af_heart", "n-cta": "af_bella"}}
+  ]
+}

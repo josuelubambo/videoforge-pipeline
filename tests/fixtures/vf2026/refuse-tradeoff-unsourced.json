@@ -1,0 +1,10 @@
+{
+  "id": "refuse-tradeoff-unsourced",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["tradeoff_unsourced"],
+  "rule": "Editorial — compromis dont la citation n'est pas dans le guide. Code plus specifique que quote_not_verbatim.",
+  "mutate": [
+    {"op": "set", "path": "document.scenes.4.claims.0.source_quote", "value": "Pick whatever feels right for your kitchen."}
+  ]
+}

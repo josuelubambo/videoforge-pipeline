@@ -1,0 +1,20 @@
+{
+  "id": "refuse-listening-without-human",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["listening_without_human_proof"],
+  "rule": "Voix et ecoute — validated_by_ear pose par une fixture, avec nom, date, hash et evidence_ref. Une fixture, la QA ou un hash ne sont pas une ecoute humaine. Ce point d'entree n'a pas de canal de preuve humaine : tout etat terminal est refuse.",
+  "mutate": [
+    {
+      "op": "set",
+      "path": "document.voice.listening_validation",
+      "value": {
+        "status": "validated_by_ear",
+        "by": "Fixture Runner",
+        "date": "2026-11-18T15:00:00Z",
+        "render_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        "evidence_ref": "qa.ok"
+      }
+    }
+  ]
+}

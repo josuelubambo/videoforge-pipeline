@@ -1,0 +1,10 @@
+{
+  "id": "refuse-disclosure-text",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["disclosure_text"],
+  "rule": "Divulgation — phrase differente de la phrase gelee.",
+  "mutate": [
+    {"op": "set", "path": "document.disclosure.text", "value": "Thanks for watching."}
+  ]
+}

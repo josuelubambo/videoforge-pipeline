@@ -1,0 +1,10 @@
+{
+  "id": "refuse-number-not-in-source",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["number_not_in_source"],
+  "rule": "Editorial — chiffre de l'approved_text absent de la citation et du guide.",
+  "mutate": [
+    {"op": "set", "path": "document.scenes.2.approved_text", "value": "The probe reaches 99 degrees in one second."}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "valid-duration-20",
+  "base": "valid-draft.json",
+  "decision": "accept",
+  "codes": [],
+  "publishable": false,
+  "holds": ["listening_pending"],
+  "rule": "Temps et cadrage — somme des cibles exactement 20 s, borne basse incluse.",
+  "mutate": [
+    {"op": "set", "path": "document.scenes.1.duration.target", "value": 4.0},
+    {"op": "set", "path": "document.scenes.2.duration.target", "value": 3.0}
+  ]
+}

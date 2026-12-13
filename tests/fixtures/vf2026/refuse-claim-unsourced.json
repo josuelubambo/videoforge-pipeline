@@ -1,0 +1,10 @@
+{
+  "id": "refuse-claim-unsourced",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["claim_unsourced"],
+  "rule": "Editorial — affirmation produit sans citation. Une claim de tradeoff dans le meme etat serait tradeoff_unsourced, pas ce code.",
+  "mutate": [
+    {"op": "delete", "path": "document.scenes.1.claims.0.source_quote"}
+  ]
+}

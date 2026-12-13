@@ -1,0 +1,6 @@
+site_url = "https://example.invalid"
+amazon_tag = "example-20"
+marketplace = "www.amazon.com"
+categories = ["Home", "Kitchen", "Electronics"]
+drafts_dir = "drafts"
+data_dir = "data"

@@ -1,0 +1,10 @@
+{
+  "id": "refuse-duration-bounds",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["duration_bounds"],
+  "rule": "Temps et cadrage — min <= target <= max n'est pas tenu. La somme des cibles ne change pas.",
+  "mutate": [
+    {"op": "set", "path": "document.scenes.2.duration", "value": {"min": 5.0, "max": 6.0, "target": 4.0}}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "refuse-price-rating-trial",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["price_rating_or_trial"],
+  "rule": "Editorial — prix, note ou essai personnel. Le mot Price sur la page ne les autorise pas. Ce code prime sur number_not_in_source.",
+  "mutate": [
+    {"op": "set", "path": "document.scenes.2.approved_text", "value": "I tried it at home. Rated 5 stars and on sale for $19.99."}
+  ]
+}

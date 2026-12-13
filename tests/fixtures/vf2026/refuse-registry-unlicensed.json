@@ -1,0 +1,23 @@
+{
+  "id": "refuse-registry-unlicensed",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["unlicensed_registry_image"],
+  "rule": "Refus d'incorporation — image du registre des 95 IMAGE AFFICHEE NON LICENCIEE. scope_video true ne leve pas le refus. Le sha256 est celui du fichier affiche sur le guide Acme Precision. La ligne de statut est le registre fourni au validateur : registre-images-prod.txt ne contient que les comptes (94 FICHE_AMAZON + 1 FABRICANT), pas les empreintes.",
+  "mutate": [
+    {"op": "set", "path": "document.scenes.2.media.sha256", "value": "ad169b50ace73f4b4bcf236f6a3868d88ae28d713afea6b3259c491bab911f4b"},
+    {"op": "set", "path": "document.scenes.2.media.provenance.scope_video", "value": true},
+    {
+      "op": "set",
+      "path": "context.registry",
+      "value": [
+        {
+          "sha256": "ad169b50ace73f4b4bcf236f6a3868d88ae28d713afea6b3259c491bab911f4b",
+          "status": "IMAGE AFFICHÉE NON LICENCIÉE",
+          "source_type": "FICHE_AMAZON",
+          "asin": "B00DEMO001"
+        }
+      ]
+    }
+  ]
+}

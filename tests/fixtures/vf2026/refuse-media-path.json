@@ -1,0 +1,10 @@
+{
+  "id": "refuse-media-path",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["media_path_unsafe"],
+  "rule": "Temps et cadrage — chemin hors racine, composant .. interdit.",
+  "mutate": [
+    {"op": "set", "path": "document.scenes.2.media.path", "value": "../secret.png"}
+  ]
+}

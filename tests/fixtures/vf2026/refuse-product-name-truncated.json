@@ -1,0 +1,10 @@
+{
+  "id": "refuse-product-name-truncated",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["product_name_truncated"],
+  "rule": "Editorial — le carton produit affiche le nom exact en entier. Pas d'ellipse.",
+  "mutate": [
+    {"op": "set", "path": "document.scenes.1.approved_text", "value": "Acme Precision..."}
+  ]
+}

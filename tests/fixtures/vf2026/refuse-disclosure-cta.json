@@ -1,0 +1,10 @@
+{
+  "id": "refuse-disclosure-cta",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["disclosure_cta_missing"],
+  "rule": "Divulgation — rappel visuel absent pendant le CTA.",
+  "mutate": [
+    {"op": "set", "path": "document.disclosure.repeat_on_cta", "value": false}
+  ]
+}

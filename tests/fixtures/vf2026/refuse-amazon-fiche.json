@@ -1,0 +1,13 @@
+{
+  "id": "refuse-amazon-fiche",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["amazon_fiche_unlicensed"],
+  "rule": "Refus d'incorporation — fiche Amazon ou amazon_paapi sans licence video ecrite. Le cache d'image 24 h n'autorise pas l'incrustation. Ce point d'entree ne peut pas recevoir une licence verifiee : le code reste un refus.",
+  "mutate": [
+    {"op": "set", "path": "document.scenes.2.media.sha256", "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"},
+    {"op": "set", "path": "document.scenes.2.media.provenance.source_type", "value": "amazon_paapi"},
+    {"op": "set", "path": "document.scenes.2.media.provenance.license", "value": "Product Advertising API image cache, 24h"},
+    {"op": "set", "path": "document.scenes.2.media.provenance.scope_video", "value": true}
+  ]
+}

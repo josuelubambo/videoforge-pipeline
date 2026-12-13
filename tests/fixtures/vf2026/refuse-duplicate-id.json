@@ -1,0 +1,10 @@
+{
+  "id": "refuse-duplicate-id",
+  "base": "valid-draft.json",
+  "decision": "refuse",
+  "codes": ["duplicate_id"],
+  "rule": "Identite et destination — scene_id uniques, segments compris.",
+  "mutate": [
+    {"op": "set", "path": "document.scenes.2.scene_id", "value": "hook-01"}
+  ]
+}
